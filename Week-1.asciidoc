@@ -1,0 +1,16 @@
+# Week 1 learning log
+
+HTML is like the skeleton, walls of a website. it defines elements like headings, paragraphs, images, videos, URLS etc. It mainly uses a system of tags (e.g." <h1>,<p>,<ul>" etc.)
+
+CSS is the representation and style of the website. It adds things like background color, font size, font color, how you want the elements to be displayed e.g. flex box and much more. It basically helps to beautify the website.
+
+While styling a website, for instance you want all of the text to be the same color, you can do this by declaring it in the main of the CSS or by stating it as !important. However, if you want your <h1> heading to differ from <p>, you may add a selector in your CSS file. Like this
++p{+
+ +color:blue;+
++}+
+
+In the case where you don't want a separate CSS file, you can use CSS inline style. And they look something like this. 
+<p style='color:blue;'>Hello World!</p>
+Unlike coding in p5.js, adding the ending ';' is very important else your code may give some errors. 
+
+Using a flex box makes it easier to divide and arrange your elements on the webpage. For instance, you want all of your h1 headings to be placed vertically but your p1 to be placed horisontally. you may do so by using flex-direction: row; and flex-direction: column;

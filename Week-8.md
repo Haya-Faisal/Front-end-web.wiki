@@ -8,3 +8,10 @@ So what I want to accomplish next week is:
 *  figure out the navbar
 * Fix the scroll thingy because its not scrolling down properly right now.
 * Add the module, partners and footer section.
+
+## Homework learning log
+In the book "the js way" the chapter regarding DOM is a new concept to me. From what I understand from the reading is that the DOM is like a blueprint of the website. So when the browser loads the webpage, with the help of DOM it is able to see the whole structure of the website instead of simple text. DOM object has properties and methods that can be modified in javascript. However, in HTML the the file cannot be modified through the javascript. Using DOM in javascript, the html file can be accessed.
+
+According to chapter 14, the DOM file can be treated like an array. It can be accessed using indexing, a specific class can be found, a lenght of an object can be determined. if a specific element is needed, you can use the method, getelementsbytagname. if a class is needed, you get get it by using the class name.
+
+But I am wondering, how can this DOM feature be useful while making a website?
